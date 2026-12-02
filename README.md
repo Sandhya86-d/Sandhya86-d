@@ -19,7 +19,7 @@ Passionate about transforming raw data into actionable insights through analytic
 
 🎓 B.Tech Graduate
 
-📊 Aspiring Data Analyst with a passion for solving business problems using data.
+📊 Associate Data Analyst with a passion for solving business problems using data.
 
 I believe every dataset has a story to tell, and I enjoy discovering insights through analysis, visualization, and continuous learning.
 
